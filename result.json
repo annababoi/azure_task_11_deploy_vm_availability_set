@@ -180,10 +180,6 @@
       "apiVersion": "2026-04-01",
       "name": "[parameters('availabilitySets_mateavalset_name')]",
       "location": "denmarkeast",
-      "dependsOn": [
-        "[resourceId('Microsoft.Compute/virtualMachines', parameters('virtualMachines_matebox_1_name'))]",
-        "[resourceId('Microsoft.Compute/virtualMachines', parameters('virtualMachines_matebox_2_name'))]"
-      ],
       "sku": {
         "name": "Aligned"
       },
